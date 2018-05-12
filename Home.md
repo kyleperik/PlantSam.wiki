@@ -18,6 +18,9 @@ for (let thing of things) {
 
 ## Control Structure Blocks
 All control structure commands such as `if`, `else`, `for`, and `while` must have their contents on a separate line. The reasoning behind this has to do with the addition of inner logic in the future. If one line of code is executed in a block, a one-liner control statement can seem sufficient, but once more than one line is potentially introduced in the future it must be moved beyond the one line anyways. To avoid refactoring in the future and to improve the consistency of the codebase, even one-liner control statements should be split into having the body on a separate line.
+
+***
+
 Correct:
 ```javascript
 if (isTrue) {
@@ -34,6 +37,9 @@ while (isTrue) {
     ...
 }
 ```
+
+***
+
 Incorrect:
 ```javascript
 if (isTrue) {...}
