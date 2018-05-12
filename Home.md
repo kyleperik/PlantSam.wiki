@@ -5,9 +5,13 @@ Due to consistency among other common programming languages, ES6's `let` should 
 Variables should not have single character names unless it is the most appropriate for the situation. For example, an x coordinate can be named `x`, for that is the simplest appropriate name.
 
 Lists should have plural names of the singular kind of data held in it.
-`let things = [thing1, thing2, thing3];`
+```javascript
+let things = [thing1, thing2, thing3];
+```
 
 In regards to looping, the current variable of the iteration should be the singular form of the plural collection name.
-`for (let thing of things) {
+```javascript
+for (let thing of things) {
     ...
-}`
+}
+```
